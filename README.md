@@ -2,7 +2,7 @@
 Status: Working - Recently converted to NixOS 25. This is NConvert-Interface, the second generation of the interface.
 
 Here is the readme contents from before conversion...
-```
+`````
 ### Description:
 Its a Python QTWeb Gradio interface for converting ANY image format to ANY imgage format, even rare ones like .pspimage, all made possible through NConvert binary command line tool. The program provides a user-friendly menu to set the source folder, input file format, and desired output format. The scripts ensures efficient and seamless conversion and management of image files, making it a practical tool for users needing to process multiple common format such as `.jpg`, `.bmp`, `.png`, etc, and also less common formats such as`.pspimage`, and vice versa, and another thing, it does this recursively through subfolders, so you can just aim it at windows pictures folder, and everything will be where it was, just in the new format too.
 
@@ -66,8 +66,8 @@ Here are my current instructions...
 - If the program gets too big for one script (which is currently not the case), then create new `.\scripts\utilities.py`, and move all non core functions (list) out of launcher.py into utilities.
 - Need additional option in batch menu, to launch without debug (command prompt) being open in background.
 
-```
-...and requires updating to NixOS relvancy.
+`````
+...and requires updating to NixOS relvancy, as well as mentioning a necessary amount of wine/python pre-setup on the host system..
 
 ## DISCLAIMER:
 This software is subject to the terms in License.Txt, covering usage, distribution, and modifications. For full details on your rights and obligations, refer to License.Txt.
