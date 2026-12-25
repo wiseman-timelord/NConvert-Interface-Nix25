@@ -67,7 +67,7 @@ Here are my current instructions...
 - Need additional option in batch menu, to launch without debug (command prompt) being open in background.
 
 `````
-...and requires updating to NixOS relvancy, as well as mentioning a necessary amount of wine/python pre-setup on the host system..
+...and requires updating to NixOS relvancy, as well as mentioning a necessary amount of wine/python pre-setup on the system used..
 
 ## DISCLAIMER:
 This software is subject to the terms in License.Txt, covering usage, distribution, and modifications. For full details on your rights and obligations, refer to License.Txt.
