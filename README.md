@@ -15,14 +15,14 @@ Its a Python QTWeb Gradio interface for converting ANY image format to ANY imgag
 - **Persistent Settings**: Remembers format from/to and target folder.
 - **Error Handling**: Displays errors for any files that fail to convert.
 - **Bleep On Complete**: Incase for some reasoning it is going to take a while.
-
+`````
 ### Preview:
 - The Video Demonstration on YouTube (for v1.40)...
 <br>[![NConvert-Batch on YouTube](./media/wisetime_youtube.jpg)](https://www.youtube.com/watch?v=kzSG1_gc_LE)
 
 - The NConvert-Interface main program display (v1.40)...
 ![Alternative text](https://github.com/wiseman-timelord/NConvertBatch/blob/main/media/gradio_interface.jpg)
-
+`````
 ## Requirements:
 Needs re-assessment, however..
 - "Windows 8.1?/10/11" -Qwen - "Windows 11 & 10" -GLM. Opinions differ, I use/test it on Windows 10.
