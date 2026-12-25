@@ -11,6 +11,13 @@ A Python GUI for batch converting images between formats, including less common 
 - Optional deletion of originals, only for files that converted successfully.
 - Gradio interface in its own Qt WebEngine window, with live progress.
 
+### Preview:
+- The Video Demonstration on YouTube (for v1.40 of Windows version)...
+<br>[![NConvert-Batch on YouTube](./media/wisetime_youtube.jpg)](https://www.youtube.com/watch?v=kzSG1_gc_LE)
+
+- The NConvert-Interface main program display (for v1.40 of Windows version)...
+![Alternative text](https://github.com/wiseman-timelord/NConvertBatch/blob/main/media/gradio_interface.jpg)
+
 ### REQUIREMENTS:
 - NixOS 25.11 on x86_64.
 - Python 3.12 on PATH (3.10 and 3.11 are also accepted). Add `python312` to `environment.systemPackages`, or run `nix-shell -p python312`.
